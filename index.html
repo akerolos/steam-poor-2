@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steam Poor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="https://img.icons8.com/3d-fluency/1200/steam-circled.jpg">
+    <Link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-left">
+            <div class="steam-logo">
+                <img src="/steam-removebg-preview.png" alt="Steam Logo" class="steam-logo-img">
+                <span class="logo-text">STEAM <small class="poor-tag">POOR</small></span>
+            </div>
+
+            <div class="nav-links">
+    <button class="nav-btn" data-target="home">Home</button>
+    <button class="nav-btn" data-target="library">Library</button>
+    <button class="nav-btn" data-target="store">Store</button>
+    <button class="nav-btn" data-target="about">About</button>
+</div>
+
+            <!-- الجزء اليمين: الـ Wallet وأزرار التحكم -->
+
+            <div class="nav-right">
+                <div class="wallet-amount">
+                    Wallet : <span class="zero-balance">$0.00</span>
+                </div>
+                <div class="user-profile">
+                    <span class="avatar">👤</span>
+                    <a class="username" href="profile.html">Ghalban_74</a>
+                </div>
+
+
+
+            </div>
+
+
+
+    </nav>
+
+    <header class="hero-section">
+        <div class="hero-content">
+            <h1>WELCOME TO STEAM POOR</h1>
+            <p>حيث كل الألعاب ببلاش، لأن محفظتك مفيهاش خيار آخر. تصفح وحمّل ألعابك المفضلة مجاناً بالكامل!</p>
+            <button class="hero-btn"
+                onclick="document.getElementById('store').scrollIntoView({behavior: 'smooth'})">Browse Store</button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- 2. سكشن الـ Store  -->
+
+    <section id="store" class="section-container">
+        <h2 class="section-title"><i class="fa-solid fa-shop"></i> Trending Store</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>CS GO 2</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHzXG-lyICf1WKX0FwKPWN52WE1mdvwVwR6A&s"
+                    alt="CS GO 2">
+                <p>Price : 0</p>
+                <button class="buy-btn">Buy</button>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <h3>Free Fire</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAiq2qkUickfzM2Lsn09-W8_yO9BYwyNVxVw&s"
+                    alt="Free Fire">
+                <p>Price : 0</p>
+                <button class="buy-btn">Buy</button>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <h3>Fifa</h3>
+
+                <img src="https://compuscience.com.eg/8531-medium_default/ea-sports-fifa-22-playstation-4.jpg"
+                    alt="Fifa">
+
+                <p>Price : 0</p>
+
+                <button class="buy-btn">Buy</button>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <h3>EFOOTBALL</h3>
+
+                <img src="https://e-football-dl.konami.net/build/img/efootball_2025/apple-touch-icon-precomposed.png?v3p"
+                    alt="EFOOTBALL">
+
+                <p>Price : 0</p>
+
+                <button class="buy-btn">Buy</button>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <h3>PUBG</h3>
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd8uvMlQsKTRkuC3OqwyLE0NqI8w7LHB7OvR6PDfbn1w&s"
+                    alt="PUBG">
+
+                <p>Price : 0</p>
+
+                <button class="buy-btn">Buy</button>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <h3>Rocket league</h3>
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVAzZm5AAlXXD8gnZrviumY1cEIkVGO3WUpHRxmw8AGg&s"
+                    alt="Rocket League">
+
+                <p>Price : 0</p>
+
+                <button class="buy-btn">Buy</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- 3. سكشن الـ Library  -->
+
+    <section id="library" class="section-container">
+        <h2 class="section-title"><i class="fa-solid fa-gamepad"></i> My Library</h2>
+        <div class="library-grid">
+            <div class="lib-card">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVAzZm5AAlXXD8gnZrviumY1cEIkVGO3WUpHRxmw8AGg&s"
+                    alt="Rocket League">
+                <div class="lib-info">
+                    <h3>Rocket League</h3>
+                    <p>Status: Ready to Play</p>
+                    <button class="play-btn">Play Now</button>
+                </div>
+            </div>
+            <div class="lib-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHzXG-lyICf1WKX0FwKPWN52WE1mdvwVwR6A&s"
+                    alt="CS GO 2">
+                <div class="lib-info">
+                    <h3>CS GO 2</h3>
+                    <p>Status: Installed</p>
+                    <button class="play-btn">Play Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 4. سكشن الـ About  -->
+    <section id="about" class="section-container">
+        <h2 class="section-title"><i class="fa-solid fa-circle-info"></i> About Steam Poor</h2>
+        <div class="about-content">
+            <p>مرحباً بك في منصة <strong>Steam Poor</strong>، المنصة الأولى عالمياً المصممة خصيصاً للـ Gamers الكحيانين
+                نحن هنا لنقضي على فكرة "مفيش فلوس نلعب". نوفر لك تجربة تصفح شبيهة بالمنصات العالمية ولكن بأسعار تناسب
+                محفظتك الصفرية.</p>
+            <p>تم تطوير هذا المشروع بواسطة تيم web developers قد الدنيا عشان نتريق علي الكحيانين الي احنا منهم</p>
+        </div>
+    </section>
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3>About</h3>
+                <a href="#">About Us</a>
+                <a href="#">Our Team</a>
+                <a href="#">Games</a>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <a href="#">Home</a>
+                <a href="#">Services</a>
+                <a href="#">Library</a>
+            </div>
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <a href="#">Email</a>
+                <a href="#">Support</a>
+                <div class="social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            <p>
+                @ Developed by :
+
+                <a href="https://www.instagram.com/marioo.9x/" target="_blank">Marioo </a> \
+                <a href="https://www.instagram.com/kero.los508/" target="_blank">Forera </a> \
+                <a href="https://www.instagram.com/mahmoud_ibrahim_mahmoud_1/" target="_blank">Elqodua </a>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
